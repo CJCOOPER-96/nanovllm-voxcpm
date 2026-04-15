@@ -15,6 +15,8 @@ dependencies = [
     "lameenc",
     "boto3",
     "huggingface_hub",
+	"torch>=2.5.0,<2.10,!=2.6.*",
+	"flash-attn==2.8.3",
 ]
 
 [tool.setuptools.packages.find]
